@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/11/22 09:41:46.000.043,=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/22 09:46:20.000.263,C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\princ\OneDrive\Área de Trabalho\Prova 22.11.2025\TelaPrincipal.dfm</Transaction>
+    <Transaction>2025/11/22 09:46:20.000.263,C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\princ\OneDrive\Área de Trabalho\Prova 22.11.2025\TelaPrincipal.pas</Transaction>
+    <Transaction>2025/11/22 09:46:55.000.091,C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\ContaBancaria.dproj</Transaction>
+    <Transaction>2025/11/22 09:59:45.000.018,=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/22 10:00:23.000.893,C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\princ\OneDrive\Área de Trabalho\Prova 22.11.2025\ContaBancaria.pas</Transaction>
+    <Transaction>2025/11/22 10:29:30.000.065,C:\Users\princ\OneDrive\Área de Trabalho\Prova 22.11.2025\ContaBancaria.pas=C:\Users\princ\OneDrive\Área de Trabalho\Prova 22.11.2025\ContaBancariaBanco.pas</Transaction>
+    <Transaction>2025/11/22 10:31:37.000.199,C:\Users\princ\OneDrive\Área de Trabalho\Prova 22.11.2025\ContaBancariaBanco.pas=C:\Users\princ\OneDrive\Área de Trabalho\Prova 22.11.2025\ContaBancaria.pas</Transaction>
+    <Transaction>2025/11/22 10:36:39.000.304,C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\ContaBancaria.dproj=C:\Users\princ\OneDrive\Área de Trabalho\Prova 22.11.2025\ContaBanco.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
